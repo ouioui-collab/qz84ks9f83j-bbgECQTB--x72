@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow">
+  <link href="ecqtbaise.css" rel="stylesheet" type= "text/css">
+  <title>Questionnaire</title>
+
+  <!-- IMPORTANT : defer = le JS s'exécute après le chargement du HTML -->
+  <script src="ecqtbaise.js" defer></script>
+</head>
+
+<body>
+
+  <fieldset>
+    <legend>Question 1</legend>
+
+    <h4>Quel est ton personnage préféré ?</h4>
+
+    <label for="reponse">Réponse :</label>
+    <input type="text" id="reponse" placeholder="Ex: shrek, ingrid..." />
+
+    <p id="resultat"></p>
+
+    <img id="photoNormal" src="C’est pas moi....png" alt="Photo normale" style="display:none; width:320px; height:auto;">
+    <img id="photoShrek" src="Shrek toes.png" alt="Photo Shrek" style="display:none; width:320px; height:auto;">
+    <img id="photoIngrid" src="ecqtbaise.webp" alt="Photo Ingrid" style="display:none; width:320px; height:auto;">
+  </fieldset>
+
+  <br>
+
+  <fieldset>
+    <legend>Question 2</legend>
+
+    <h4>Est-ce que tu baises ?</h4>
+
+    <select id="choix">
+      <option value="">-- Choisis une réponse --</option>
+      <option value="oui">Oui</option>
+      <option value="non">Non</option>
+    </select>
+
+    <button type="button" id="envoyer">Envoyer</button>
+
+    <br><br>
+
+    <img id="photoOui" src="oui.png" alt="Photo Oui" style="display:none; width:320px; height:auto;">
+    <img id="photoNon" src="non.png" alt="Photo Non" style="display:none; width:320px; height:auto;">
+  </fieldset>
+
+</body>
+</html>
